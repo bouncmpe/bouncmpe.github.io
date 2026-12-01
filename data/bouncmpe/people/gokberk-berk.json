@@ -15,5 +15,6 @@
     "machinelearning"
   ],
   "type": "person",
-  "thumbnail": "images/people/gokberk_berk.jpg"
+  "thumbnail": "images/people/gokberk_berk.jpg",
+  "research_areas": ["Computer Vision", "Pattern Recognition", "Machine Learning"]
 }
