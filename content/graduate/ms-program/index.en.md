@@ -35,31 +35,35 @@ thesis proposal is accepted, the student starts the M.Sc. thesis. {{< /card >}}
 
 - The online application site contains a survey for the candidate to select six evaluators among [full-time CmpE faculty members](/people/faculty/) as the Preferred Instructors. The candidate must select them in line with their research interests.
 
-## Pre-evaluation
+## Written Scientific Examination Topics
 
-- The applications are processed case by case in the pre-evaluation phase. Note that incomplete applications may not be considered for further evaluation and the candidate may not be invited to an interview. Beware that the workflow in the University's online application system allows finalizing an application with missing documents.
+- All applicants are required to take the written scientific examination.
 
-- Pre-evaluation is applied by the Preferred Instructors. This phase is carried out by studying the application documents. If necessary, Preferred Instructors may contact the applicant before finalizing the pre-evaluation process. Only selected applicants are invited to the scientific interview.
+### Compulsory Section (3 Questions)
 
-- The result of the pre-evaluation is sent to each applicant a few days before the interview date. If an applicant is invited to the interview, then a detailed schedule for the scientific interview is also sent.
+- Introduction to Computers and Programming:
+  - https://registration.bogazici.edu.tr/ais/course/7553
+  - https://registration.bogazici.edu.tr/ais/course/9487
 
-## Scientific Interview
+### Fundamental Engineering Mathematics (3 Questions)
 
-- At least two faculty members conduct the scientific interview of the candidates who passed the pre-evaluation phase. The interviewers may be different from the ones in the survey.
+- [Linear Algebra](https://registration.bogazici.edu.tr/ais/course/780)
+- [Probability and Statistics](https://registration.bogazici.edu.tr/ais/course/9597)
 
-- Each interview takes 10 or 15 minutes at the interviewer's office. The interview involves a discussion of the candidate's past academic record, research direction, skillset, and technical knowledge. Between two interviews there is at least a 10-minute period so the applicant can be ready at the next office. The interval can be longer due to scheduling constraints.
+### Advanced Computer Science Topics (6 Questions)
 
-- Each applicant is expected to appear in the interview. If they cannot be physically present for the interview, a teleconference may be requested by the applicant by directly writing to the interviewer. The interviewer may or may not accept the teleconference request. If the request is not accepted, the applicant is assumed to be absent.
+- [Data Structures and Algorithms](https://registration.bogazici.edu.tr/ais/course/1336)
+- [Operating Systems](https://registration.bogazici.edu.tr/ais/course/7558)
+- [Digital Design](https://registration.bogazici.edu.tr/ais/course/7554)
+- [Discrete Computational Structures](https://registration.bogazici.edu.tr/ais/course/1172)
 
-- After the interviews, the applicant may revise the list of Preferred Instructors. This may include the addition or removal of a member as well as changing the order in the list. In this case, the applicant should submit the new list before the deadline specified in the invitation mail.
+**Total Number of Questions: 12 (3 compulsary + 3 others = 6 questions must be solved.)**
 
-## Evaluation
 
-- The Admission Committee evaluates each application based on several criteria, including the interview performance, evaluations of the CmpE Faculty Members about the candidate, transcript(s), and reference letters to reach a final decision.
+## Announcement of Admissions
 
 - The admission list is officially announced from the website of the Institute of Graduate Studies in Science and Engineering.
 
-- A CmpE Faculty Member in the final Preferred Instructors list of each accepted candidate is assigned as their Thesis Supervisor and Academic Advisor throughout the M.Sc. studies.
 
 ## Registration
 

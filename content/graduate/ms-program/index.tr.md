@@ -34,31 +34,36 @@ kabul edildikten sonra öğrenci, yüksek lisans tezine başlar. {{< /card >}}
 
 - Çevrim içi başvuru sayfasında, adayın [tam zamanlı öğretim üyeleri](/tr/people/faculty/) arasından Tercih Edilen Öğretim Üyesi olarak altı değerlendirici seçtiği bir anket bulunur. Adayın bu seçimi kendi araştırma ilgi alanlarıyla uyumlu biçimde yapması gerekir.
 
-## Ön Değerlendirme
 
-- Başvurular ön değerlendirme aşamasında tek tek incelenir. Eksik başvuruların değerlendirmeye alınmayabileceğini ve adayın mülakata çağrılmayabileceğini unutmayın. Üniversitenin çevrim içi başvuru sisteminin, eksik belgeyle de başvurunun tamamlanmasına izin verdiğine dikkat edin.
+## Yazılı Bilim Sınavı Konuları
 
-- Ön değerlendirme, Tercih Edilen Öğretim Üyeleri tarafından yapılır. Bu aşama başvuru belgelerinin incelenmesiyle yürütülür. Gerekli görülürse, Tercih Edilen Öğretim Üyeleri ön değerlendirmeyi sonuçlandırmadan önce adayla iletişime geçebilir. Yalnızca seçilen adaylar bilimsel mülakata çağrılır.
+- Tüm adayların yazılı bilim sınavına girmesi zorunludur.
 
-- Ön değerlendirme sonucu, mülakat tarihinden birkaç gün önce her adaya iletilir. Aday mülakata çağrıldıysa, bilimsel mülakata ilişkin ayrıntılı program da kendisine gönderilir.
+### Zorunlu Kısım (3 Soru)
 
-## Bilimsel Mülakat
+- Bilgisayar ve Programlamaya Giriş:
+  - https://registration.bogazici.edu.tr/ais/course/7553
+  - https://registration.bogazici.edu.tr/ais/course/9487
 
-- Ön değerlendirmeyi geçen adayların bilimsel mülakatı en az iki öğretim üyesi tarafından yapılır. Mülakatı yapan öğretim üyeleri, ankette seçilenlerden farklı olabilir.
+### Temel Mühendislik Matematiği (3 Soru)
 
-- Her mülakat, öğretim üyesinin ofisinde 10 veya 15 dakika sürer. Mülakatta adayın geçmiş akademik kaydı, araştırma yönelimi, beceri kümesi ve teknik bilgisi konuşulur. İki mülakat arasında, adayın bir sonraki ofiste hazır olabilmesi için en az 10 dakikalık bir süre bırakılır. Bu aralık, programdan kaynaklı nedenlerle daha uzun olabilir.
+- [Lineer Cebir](https://registration.bogazici.edu.tr/ais/course/780)
+- [Olasılık ve İstatistik](https://registration.bogazici.edu.tr/ais/course/9597)
 
-- Her adayın mülakata katılması beklenir. Mülakatta fiziksel olarak bulunamayacak adaylar, doğrudan ilgili öğretim üyesine yazarak çevrim içi görüşme talebinde bulunabilir. Öğretim üyesi bu talebi kabul edebilir veya etmeyebilir. Talep kabul edilmezse aday katılmamış sayılır.
+### İleri Bilgisayar Konuları (6 Soru)
 
-- Mülakatlardan sonra aday, Tercih Edilen Öğretim Üyeleri listesini güncelleyebilir. Bu güncelleme listeye üye eklemeyi, listeden üye çıkarmayı veya sıralamayı değiştirmeyi kapsayabilir. Bu durumda adayın yeni listeyi davet e-postasında belirtilen son tarihten önce iletmesi gerekir.
+- [Veri Yapıları ve Algoritmalar](https://registration.bogazici.edu.tr/ais/course/1336)
+- [İşletim Sistemleri](https://registration.bogazici.edu.tr/ais/course/7558)
+- [Dijital Tasarım](https://registration.bogazici.edu.tr/ais/course/7554)
+- [Ayrık Hesaplama Yapıları](https://registration.bogazici.edu.tr/ais/course/1172)
 
-## Değerlendirme
+**Toplam Soru Sayısı: 12 (3 zorunlu + 3 diğer = 6 soru çözülmelidir.)**
 
-- Kabul Komisyonu her başvuruyu; mülakat performansı, öğretim üyelerinin aday hakkındaki değerlendirmeleri, transkript(ler) ve referans mektupları gibi çeşitli ölçütlere göre değerlendirerek nihai karara ulaşır.
+
+## Kabul Listesi Duyurusu
 
 - Kabul listesi, Fen Bilimleri Enstitüsü'nün web sitesinden resmî olarak duyurulur.
 
-- Kabul edilen her adayın nihai Tercih Edilen Öğretim Üyeleri listesindeki bir öğretim üyesi, yüksek lisans eğitimi boyunca Tez Danışmanı ve Akademik Danışmanı olarak atanır.
 
 ## Kayıt
 
