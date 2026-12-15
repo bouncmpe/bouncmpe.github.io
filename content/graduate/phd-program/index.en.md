@@ -38,27 +38,37 @@ thesis proposal is accepted, the student starts the PhD thesis. {{< /card >}}
 
 - Before finishing the application process, each candidate must identify a desired area of research and prepare a detailed statement of purpose (SoP). The SoP is a key document in the decision process, it is very strongly advised that candidates get in contact with a full-time faculty member who has matching research interests and get a confirmation that the faculty member is willing to guide the candidate throughout the PhD research. This faculty member will act as both the academic advisor and the thesis supervisor. Please find the most recent list of the CmpE faculty, along with keywords of research interest, [here](/people/faculty/).
 
-## Pre-evaluation
+## Written Scientific Examination Topics
 
-- The applications are processed case by case in the pre-evaluation phase. Note that incomplete applications may not be considered for further evaluation and the candidate may not be invited to an interview. Beware that the workflow in the University's online application system allows finalizing an application with missing documents.
+- All applicants are required to take the written scientific examination.
 
-- Pre-evaluation is done by the Admission Committee. This phase is carried out by studying the application documents. If necessary, one of the committee members may contact the applicant before finalizing the pre-evaluation process. Only selected applicants are invited to the scientific interview.
+### Compulsory Section (3 Questions)
 
-- The result of the pre-evaluation is sent to each applicant a few days before the interview date.
+- Introduction to Computers and Programming:
+  - https://registration.bogazici.edu.tr/ais/course/7553
+  - https://registration.bogazici.edu.tr/ais/course/9487
 
-## Scientific Interview
+### Fundamental Engineering Mathematics (3 Questions)
 
-- The CmpE Faculty Members conduct the scientific interview of the candidates.
+- [Linear Algebra](https://registration.bogazici.edu.tr/ais/course/780)
+- [Probability and Statistics](https://registration.bogazici.edu.tr/ais/course/9597)
 
-- Once invited, each applicant must be present in person during the designated time slot for their interview. The interview typically takes between 5-15 minutes and involves a discussion of the candidate's past academic record, research direction, skillset and technical knowledge. If a candidate cannot be physically present for the interview, for instance, due to being resident in a foreign country, the Admission Committee must be informed as soon as possible in written form (e.g., via email) for a rearrangement, supported with the necessary justification.
+### Advanced Computer Science Topics (6 Questions)
 
-## Evaluation
+- [Data Structures and Algorithms](https://registration.bogazici.edu.tr/ais/course/1336)
+- [Operating Systems](https://registration.bogazici.edu.tr/ais/course/7558)
+- [Digital Design](https://registration.bogazici.edu.tr/ais/course/7554)
+- [Discrete Computational Structures](https://registration.bogazici.edu.tr/ais/course/1172)
 
-- The Admission Committee evaluates each application based on several criteria, including the interview performance, evaluations of the CmpE Faculty Members about the candidate, transcript(s), and reference letters to reach a final decision.
+**Total Number of Questions: 12 (3 compulsary + 3 others = 6 questions must be solved.)**
+
+## Oral Scientific Examination
+
+- Applicants who pass the written scientific examination take the oral scientific examination.
+
+## Announcement of Admissions
 
 - The admission list is officially announced from the website of the Institute of Graduate Studies in Science and Engineering.
-
-- The CmpE Faculty Member in the SoP of each accepted candidate is assigned as their Thesis Supervisor and Academic Advisor throughout the Ph.D. study.
 
 ## Registration
 

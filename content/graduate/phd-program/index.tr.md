@@ -37,27 +37,37 @@ Tez önerisi kabul edildikten sonra öğrenci, doktora tezine başlar.
 
 - Başvuru sürecini tamamlamadan önce her adayın bir araştırma alanı belirlemesi ve ayrıntılı bir niyet mektubu (Statement of Purpose, SoP) hazırlaması gerekir. Niyet mektubu karar sürecinde belirleyici bir belgedir; adayların, araştırma ilgi alanları örtüşen bir tam zamanlı öğretim üyesiyle iletişime geçmeleri ve bu öğretim üyesinin doktora araştırması boyunca kendilerine danışmanlık yapmayı kabul ettiğine dair onay almaları önemle tavsiye edilir. Bu öğretim üyesi hem akademik danışman hem de tez danışmanı olarak görev yapacaktır. Öğretim üyelerinin güncel listesine ve araştırma ilgi alanlarına [buradan](/tr/people/faculty/) ulaşabilirsiniz.
 
-## Ön Değerlendirme
+## Yazılı Bilim Sınavı Konuları
 
-- Başvurular ön değerlendirme aşamasında tek tek incelenir. Eksik başvuruların değerlendirmeye alınmayabileceğini ve adayın mülakata çağrılmayabileceğini unutmayın. Üniversitenin çevrim içi başvuru sisteminin, eksik belgeyle de başvurunun tamamlanmasına izin verdiğine dikkat edin.
+- Tüm adayların yazılı bilim sınavına girmesi zorunludur.
 
-- Ön değerlendirme Kabul Komisyonu tarafından yapılır. Bu aşama başvuru belgelerinin incelenmesiyle yürütülür. Gerekli görülürse, komisyon üyelerinden biri ön değerlendirmeyi sonuçlandırmadan önce adayla iletişime geçebilir. Yalnızca seçilen adaylar bilimsel mülakata çağrılır.
+### Zorunlu Kısım (3 Soru)
 
-- Ön değerlendirme sonucu, mülakat tarihinden birkaç gün önce her adaya iletilir.
+- Bilgisayar ve Programlamaya Giriş:
+  - https://registration.bogazici.edu.tr/ais/course/7553
+  - https://registration.bogazici.edu.tr/ais/course/9487
 
-## Bilimsel Mülakat
+### Temel Mühendislik Matematiği (3 Soru)
 
-- Adayların bilimsel mülakatı bölümün öğretim üyeleri tarafından yapılır.
+- [Lineer Cebir](https://registration.bogazici.edu.tr/ais/course/780)
+- [Olasılık ve İstatistik](https://registration.bogazici.edu.tr/ais/course/9597)
 
-- Mülakata çağrılan her adayın, kendisine ayrılan zaman diliminde bizzat hazır bulunması gerekir. Mülakat genellikle 5-15 dakika sürer ve adayın geçmiş akademik kaydı, araştırma yönelimi, beceri kümesi ve teknik bilgisi üzerine bir görüşmeyi kapsar. Bir aday, örneğin yurt dışında ikamet ettiği için mülakatta fiziksel olarak bulunamayacaksa, gerekli gerekçesiyle birlikte en kısa sürede Kabul Komisyonu'nu yazılı olarak (örneğin e-posta ile) bilgilendirerek yeni bir düzenleme talep etmelidir.
+### İleri Bilgisayar Konuları (6 Soru)
 
-## Değerlendirme
+- [Veri Yapıları ve Algoritmalar](https://registration.bogazici.edu.tr/ais/course/1336)
+- [İşletim Sistemleri](https://registration.bogazici.edu.tr/ais/course/7558)
+- [Dijital Tasarım](https://registration.bogazici.edu.tr/ais/course/7554)
+- [Ayrık Hesaplama Yapıları](https://registration.bogazici.edu.tr/ais/course/1172)
 
-- Kabul Komisyonu her başvuruyu; mülakat performansı, öğretim üyelerinin aday hakkındaki değerlendirmeleri, transkript(ler) ve referans mektupları gibi çeşitli ölçütlere göre değerlendirerek nihai karara ulaşır.
+**Toplam Soru Sayısı: 12 (3 zorunlu + 3 diğer = 6 soru çözülmelidir.)**
+
+## Sözlü Bilim Sınavı
+
+- Yazılı sınavı geçen adaylar sözlü bilim sınavına girer.
+
+## Kabul Listesi Duyurusu
 
 - Kabul listesi, Fen Bilimleri Enstitüsü'nün web sitesinden resmî olarak duyurulur.
-
-- Kabul edilen her adayın niyet mektubunda belirttiği öğretim üyesi, doktora eğitimi boyunca Tez Danışmanı ve Akademik Danışmanı olarak atanır.
 
 ## Kayıt
 
