@@ -60,7 +60,7 @@ thesis proposal is accepted, the student starts the PhD thesis. {{< /card >}}
 - [Digital Design](https://registration.bogazici.edu.tr/ais/course/7554)
 - [Discrete Computational Structures](https://registration.bogazici.edu.tr/ais/course/1172)
 
-**Total Number of Questions: 12 (3 compulsary + 3 others = 6 questions must be solved.)**
+**Total Number of Questions: 12 (3 compulsory + 3 others = 6 questions must be solved.)**
 
 ## Oral Scientific Examination
 
