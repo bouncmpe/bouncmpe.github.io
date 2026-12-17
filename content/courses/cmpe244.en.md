@@ -19,7 +19,7 @@ aliases:
 | Course Semester | Spring |
 | Course Hours | Lecture: 3, PS:0, Labs: 2 |
 | Course Credits | 4 |
-| ECTS | 5 |
+| ECTS | 6 |
 | Grading Mode | Letter Grade |
 | Prerequisites | CMPE142 or EE240 or EE 243 |
 | Corequisites | None |

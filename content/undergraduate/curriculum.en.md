@@ -40,10 +40,10 @@ weight: 2
 | MATH202 | Differential Equations | MATH201 | 4 | 7 |
 | EE212 | Introduction to Electronic Engineering | EE210 | 3 | 4 |
 | [CMPE222](/courses/cmpe222) | Introduction to Database Systems | CMPE250 | 3 | 6 |
-| [CMPE244](/courses/cmpe244) | Computer Organization | CMPE142 | 4 | 5 |
+| [CMPE244](/courses/cmpe244) | Computer Organization | CMPE142 | 4 | 6 |
 | XSCI<sup>[[c]](#notes)</sup> | Science Elective |  | 3 | 6 |
 | TK222<sup>[[f1]](#notes)</sup> | Turkish Language and Literature II || 2 | 3 |
-| | | **Total** | **19** | **31** |
+| | | **Total** | **19** | **32** |
 | <h4>Fifth Semester</h4>|
 | **Code** | **Course Title** | **Prerequisites** | **Credits** | **ECTS** |
 | [CMPE300](/courses/cmpe300) | Analysis of Algorithms | CMPE250 | 3 | 5 |

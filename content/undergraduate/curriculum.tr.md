@@ -40,10 +40,10 @@ weight: 2
 | MATH202 | Türevsel Denklemler | MATH201 | 4 | 7 |
 | EE212 | Elektronik Mühendisliğine Giriş | EE210 | 3 | 4 |
 | [CMPE222](/tr/courses/cmpe222) | Veri Tabanı Sistemlerine Giriş | CMPE250 | 3 | 6 |
-| [CMPE244](/tr/courses/cmpe244) | Bilgisayar Organizasyonu | CMPE142 | 4 | 5 |
+| [CMPE244](/tr/courses/cmpe244) | Bilgisayar Organizasyonu | CMPE142 | 4 | 6 |
 | XSCI<sup>[[c]](#notes)</sup> | Bilim Seçmeli | | 3 | 6 |
 | TK222<sup>[[f1]](#notes)</sup> | Türkçe II | | 2 | 3 |
-| | | **Toplam** | **19** | **31** |
+| | | **Toplam** | **19** | **32** |
 | <h4>Beşinci Dönem</h4>|
 | **Ders Kodu** |**Ders Başlığı** | **Önkoşullar** | **Kredi** | **AKTS** |
 | [CMPE300](/tr/courses/cmpe300) | Algoritma Analizi | CMPE250 | 3 | 5 |
