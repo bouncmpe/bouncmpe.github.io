@@ -19,7 +19,7 @@ aliases:
 | Ders Dönemi | Bahar |
 | Ders Saatleri | Ders: 3, PS:0, Laboratuvar: 2 |
 | Ders Kredisi | 4 |
-| AKTS | 5 |
+| AKTS | 6 |
 | Notlandırma Sistemi | Harf Notu |
 | Önkoşul dersleri | CMPE142 veya EE240 veya EE243 |
 | Eşkoşul dersleri | Yok |
