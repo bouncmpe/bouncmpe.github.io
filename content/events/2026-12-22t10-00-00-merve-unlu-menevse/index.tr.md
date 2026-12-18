@@ -9,5 +9,3 @@ _build:
 ---
 
 Merve Ünlü Menevşe, “Impact of Speech and Text Representations in Spoken Language Understanding” başlıklı doktora tezini 22 Aralık 2026 saat 10.00’da Toplantı Odası’nda (Meeting Room) savunacaktır.
-
-[Savunmaya çevrim içi katılın](https://bulive.bogazici.edu.tr/b/arz-y2s-emn-dng)

@@ -9,5 +9,3 @@ _build:
 ---
 
 Merve Ünlü Menevşe’s PhD thesis defense will take place on December 22, 2026 at 10:00 in the Meeting Room.
-
-[Join the defense online](https://bulive.bogazici.edu.tr/b/arz-y2s-emn-dng)
