@@ -36,4 +36,4 @@ aliases:
 
 ## Dersi Veren Önceki Öğretim Üyeleri
 
-{{< people_alt tag="former-cmpe516" cols="3" >}}
+{{< people_alt tag="former-cmpe519" cols="3" >}}
