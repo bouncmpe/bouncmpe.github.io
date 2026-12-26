@@ -3,7 +3,7 @@ title: CMPE519
 description: Bilgisayar Biliminde Mantık
 # thumbnail: https://picsum.photos/seed/cmpe516/1400
 aliases:
-  - graduate/courses/cmpe516
+  - graduate/courses/cmpe519
 ---
 ## Ders Bilgileri
 
