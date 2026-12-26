@@ -32,7 +32,7 @@ aliases:
 
 ## Dersi Veren Öğretim Üyesi
 
-{{< people tag="cmpe516" cols="2" >}}
+{{< people tag="cmpe519" cols="2" >}}
 
 ## Dersi Veren Önceki Öğretim Üyeleri
 
